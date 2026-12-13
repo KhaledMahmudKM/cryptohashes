@@ -1,0 +1,12 @@
+{
+  "title": "Crypto Hashes",
+  "description": "Cryptographic hash calculations, online.",
+  "author": "Khaled Mahmud",
+  "homeUrl": "https://khaledmahmudkm.github.io/stacks/",
+  "url": "https://khaledmahmudkm.github.io/CryptoHashes/",
+  "stacks": {
+    "type": "tool",
+    "slug": "cryptohashes",
+    "summary":"Cryptographic hash calculations, online."
+  }
+}

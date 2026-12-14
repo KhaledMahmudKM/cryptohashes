@@ -3,7 +3,7 @@
   "description": "Cryptographic hash calculations, online.",
   "author": "Khaled Mahmud",
   "homeUrl": "https://khaledmahmudkm.github.io/stacks/",
-  "url": "https://khaledmahmudkm.github.io/CryptoHashes/",
+  "url": "https://khaledmahmudkm.github.io/cryptohashes/",
   "stacks": {
     "type": "tool",
     "slug": "cryptohashes",
